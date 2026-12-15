@@ -56,7 +56,7 @@
 [CmdletBinding()]
 param(
     [string] $ExePath      = 'D:\Daily\Kanata\kanata_windows_gui_winIOv2_cmd_allowed_x64.exe',
-    [string] $ConfigPath   = 'D:\Sync\config-hub\Kanata\kanata.kbd',
+    [string] $ConfigPath   = 'D:\sync\configs\Kanata\kanata.kbd',
     [string] $TaskName     = 'Kanata',
     [int]    $DelaySeconds = 45,
     [switch] $StartNow,

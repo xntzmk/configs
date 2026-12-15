@@ -71,8 +71,10 @@
   },
   "enableTextDrag": true,
   "textDragIgnoreInput": false,
+  "textDropIgnoreInput": false,
   "enableImageDrag": true,
   "enableLinkDrag": true,
+  "linkDropIgnoreInput": false,
   "textDragGestures": [
     {
       "action": "search",
@@ -82,16 +84,17 @@
       "action": "search",
       "active": false,
       "direction": "←",
+      "position": "last",
       "simple": false
     }
   ],
   "linkDragGestures": [
     {
-      "action": "openTab",
+      "action": "openLink",
       "direction": "→"
     },
     {
-      "action": "openTab",
+      "action": "openLink",
       "active": false,
       "direction": "←",
       "simple": false
@@ -99,14 +102,15 @@
   ],
   "imageDragGestures": [
     {
-      "action": "openTab",
-      "direction": "→"
+      "action": "openImage",
+      "direction": "→",
+      "preferLink": true
     },
     {
-      "action": "openTab",
+      "action": "openImage",
       "active": false,
       "direction": "←",
-      "preferLink": false,
+      "preferLink": true,
       "simple": false
     }
   ],
@@ -116,13 +120,15 @@
   "enableHudShadow": false,
   "trailColor": "#4285f4",
   "trailWidth": 5,
+  "enableUserScale": false,
+  "userScale": 1,
   "customCss": "",
   "distanceThreshold": 20,
   "gestureTurnTolerance": 0.1,
   "showRestrictedNotice": false,
   "macLinuxHintDismissed": false,
   "edgeGestureConflict": false,
-  "enableWheelGestures": true,
+  "enableWheelGestures": false,
   "wheelGestures": {
     "scrollUpHoldingRight": {
       "action": "switchLeftTab"
@@ -134,6 +140,7 @@
       "action": "toggleFullscreen"
     }
   },
+  "wheelThreshold": 30,
   "enableSpecialGestures": false,
   "specialGestures": {
     "leftClickHoldingRight": {
@@ -145,6 +152,7 @@
   },
   "areaSelectModifierKey": "Shift",
   "areaSelectTextUrl": false,
+  "areaSelectAutoAction": "none",
   "areaSelectWarnThreshold": 15,
   "areaSelectDelay": 0.3,
   "actionChains": {},
@@ -152,6 +160,6 @@
   "blacklist": [],
   "enableBlacklistContextMenu": false,
   "navCollapsed": false,
-  "lastSyncTime": "2026-05-25T14:45:37.229Z",
-  "_version": "2.0.3"
+  "lastSyncTime": "2026-10-30T18:01:33.343Z",
+  "_version": "2.6"
 }

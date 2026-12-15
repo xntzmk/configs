@@ -1,0 +1,9 @@
+[
+  // Tab close
+  { "key": "alt+o", "command": "workbench.action.closeOtherEditors" },
+  { "key": "alt+l", "command": "workbench.action.closeEditorsToTheRight" },
+
+  // Diagnostics
+  { "key": "f8", "command": "editor.action.marker.prev" },
+  { "key": "f9", "command": "editor.action.marker.next" }
+]

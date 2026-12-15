@@ -5,6 +5,8 @@
 ;; 行为：
 ;;   空格：轻按 = 空格，松手立即送出；按住多久都行（≤5 秒），不会再"消失"
 ;;         按住 + h/j/k/l = ← / ↓ / ↑ / →
+;;         按住 + Shift + h/l = Home / End
+;;         按住 + ,/. = [ / ]
 ;;   Alt+Q = Alt+F4（用左 Alt；F4 发出时物理 Alt 保持按下，系统收到 Alt+F4）
 ;;   其余所有键（process-unmapped-keys yes）原样直通。
 ;;
@@ -22,9 +24,10 @@
 ;; 【易错点提醒】
 ;;   space_layer 里 h/j/k/l 四个位置必须写 left/down/up/right（方向键），
 ;;   写成 h/j/k/l 的话，按住空格时按出来还是字母。
-;;   两个 deflayer 的项数必须与 defsrc 完全一致（当前都是 7 项）。
+;;   fork 只能看见 defsrc 里的键，所以 lsft、rsft 也必须在 defsrc 和两个层中映射。
+;;   两个 deflayer 的项数必须与 defsrc 完全一致（当前都是 11 项）。
 ;;
-;; 改完验证：kanata --check -c D:\Sync\kanata\kanata.kbd
+;; 改完验证：kanata --check -c D:\sync\configs\Kanata\kanata.kbd
 ;; 生效方式：托盘图标右键 -> 重载配置（Reload）
 ;; =============================================================================
 
@@ -33,8 +36,8 @@
 )
 
 (defsrc
-    lalt   q    h    j    k    l
-    spc
+    lalt   q    h    j    k    l    ,    .
+    lsft   spc  rsft
 )
 
 (defalias
@@ -42,6 +45,11 @@
     ;; fork 默认发 q；lalt 按住时改发 f4，系统收到 Alt+F4。
     ;; fork 只能看见 defsrc 里的键，因此 lalt、q 必须在 defsrc 中。
     alt_q    (fork q f4 (lalt))
+
+    ;; Shift+H / Shift+L -> Home / End；不按 Shift 时仍为左 / 右方向键。
+    ;; 物理 Shift 保持按下，所以应用实际收到 Shift+Home / Shift+End。
+    space_h  (fork left home (lsft rsft))
+    space_l  (fork right end (lsft rsft))
 
     ;; 空格：单击打空格（松手即出），按住进 Fn 层
     space_fn (tap-hold-press 150 5000 spc (layer-while-held space_layer))
@@ -53,12 +61,12 @@
 
 ;; 基础层：q 走 Alt+Q 判定，h/j/k/l 原样，空格走 SpaceFn
 (deflayer start
-    lalt   @alt_q    h    j    k    l
-    @space_fn
+    lalt   @alt_q    h    j    k    l    ,    .
+    lsft   @space_fn rsft
 )
 
-;; Fn 层：按住空格时 h/j/k/l = 方向键，q 保持原样
+;; Fn 层：按住空格时 h/j/k/l = 方向键，,/. = [/]；加 Shift 时 h/l = Home/End，q 保持原样
 (deflayer space_layer
-    lalt   q    left down up   right
-    spc
+    lalt   q    @space_h down up   @space_l [    ]
+    lsft   spc  rsft
 )

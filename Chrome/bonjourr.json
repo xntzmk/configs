@@ -1,16 +1,21 @@
 {
   "about": {
     "browser": "chrome",
-    "version": "21.2.1"
+    "version": "22.3.0"
+  },
+  "advanced": {
+    "altMode": true,
+    "escKey": true
   },
   "showall": true,
   "lang": "zh-CN",
   "dark": "system",
-  "favicon": "⚡️",
+  "favicon": "",
   "tabtitle": "",
   "greeting": "",
   "greetingsize": "3",
-  "pagegap": 10,
+  "greetingsmode": "auto",
+  "pagegap": 1,
   "pagewidth": 1600,
   "time": false,
   "main": false,
@@ -19,18 +24,18 @@
   "textShadow": 0.2,
   "announcements": "major",
   "review": -1,
-  "css": "",
+  "css": "#linkblocks.medium {\n  --block-size: 5em;\n}",
   "hide": {
-    "greetings": false,
     "settingsicon": false
   },
   "linkstyle": "medium",
   "linktitles": true,
   "linkbackgrounds": true,
   "linknewtab": false,
-  "linksrow": 5,
+  "linksrow": 6,
+  "linkiconradius": 1.1,
   "linkgroups": {
-    "on": true,
+    "on": false,
     "selected": "default",
     "groups": [
       "default"
@@ -40,14 +45,15 @@
   },
   "backgrounds": {
     "type": "files",
-    "fadein": 300,
-    "blur": 3,
-    "bright": 0.94,
-    "frequency": "pause",
+    "fadein": 600,
+    "blur": 0,
+    "bright": 0.8,
+    "frequency": "hour",
     "color": "#185A63",
     "urls": "",
     "images": "bonjourr-images-daylight",
     "videos": "bonjourr-videos-daylight",
+    "mute": true,
     "queries": {},
     "texture": {
       "type": "none"
@@ -59,6 +65,7 @@
     "analog": false,
     "seconds": false,
     "ampmlabel": false,
+    "ampmposition": "top-left",
     "worldclocks": false,
     "timezone": "auto"
   },
@@ -71,19 +78,27 @@
     "background": "#fff2"
   },
   "weather": {
-    "city": "islands-district",
+    "city": "wan-chai",
     "unit": "metric",
+    "show_unit": false,
     "provider": "",
     "moreinfo": "none",
     "forecast": "auto",
     "temperature": "actual",
     "geolocation": "approximate"
   },
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
   "notes": {
     "on": false,
     "width": 40,
     "opacity": 0.1,
-    "align": "left"
+    "align": "left",
+    "text": "## 编辑此笔记!\n\n[ ] 使用 Markdown 标题、列表和复选框\n\n[ ] 在 https://bonjourr.fr/docs/overview#notes 上了解更多信息"
   },
   "searchbar": {
     "on": false,
@@ -99,25 +114,35 @@
     "type": "classic",
     "frequency": "day",
     "author": false,
-    "last": 1764071389768
+    "last": 1797350821139
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "volume": "marimba",
+    "alarm": "marimba",
+    "history": []
   },
   "font": {
+    "color": "#ffffff",
     "size": "14",
-    "family": "Maple Hand",
+    "family": "",
     "system": true,
-    "weightlist": [
-      "300",
-      "400",
-      "600",
-      "700",
-      "800"
-    ],
+    "weightlist": [],
     "weight": "400"
   },
   "supporters": {
     "enabled": false,
-    "closed": true,
-    "month": 8
+    "closedMonth": 9
   },
   "move": {
     "selection": "single",
@@ -132,74 +157,50 @@
       }
     }
   },
-  "linkscioaij": {
-    "_id": "linkscioaij",
-    "order": 4,
-    "parent": "default",
-    "title": "南+",
-    "url": "https://bbs.imoutolove.me/index.php"
-  },
-  "linkshifeji": {
-    "_id": "linkshifeji",
-    "order": 3,
-    "parent": "default",
-    "title": "其乐",
-    "url": "https://keylol.com/forum.php"
-  },
-  "linkshpopqc": {
-    "_id": "linkshpopqc",
-    "order": 2,
-    "parent": "default",
-    "title": "百度贴吧",
-    "url": "https://tieba.baidu.com/"
-  },
-  "linksjfigqo": {
-    "_id": "linksjfigqo",
+  "linksanrqkq": {
+    "_id": "linksanrqkq",
     "order": 0,
-    "parent": "default",
-    "title": "Steam",
-    "url": "https://store.steampowered.com/"
-  },
-  "linksmccbql": {
-    "_id": "linksmccbql",
-    "order": 6,
-    "parent": "default",
-    "title": "Linux Do",
-    "url": "https://linux.do/"
-  },
-  "linksninaoe": {
-    "_id": "linksninaoe",
-    "order": 1,
-    "parent": "default",
-    "title": "哔哩哔哩",
-    "url": "https://www.bilibili.com/"
-  },
-  "linksnlhlgp": {
-    "_id": "linksnlhlgp",
-    "order": 7,
     "parent": "default",
     "title": "V2EX",
     "url": "https://www.v2ex.com/"
   },
-  "linksogiagd": {
-    "_id": "linksogiagd",
-    "order": 9,
+  "linksdkacrp": {
+    "_id": "linksdkacrp",
+    "order": 4,
     "parent": "default",
-    "title": "豆包",
-    "url": "https://www.doubao.com/"
+    "title": "STEAM",
+    "url": "https://store.steampowered.com/"
   },
-  "linksrcdbpo": {
-    "_id": "linksrcdbpo",
-    "order": 5,
+  "linksemglmr": {
+    "_id": "linksemglmr",
+    "order": 1,
     "parent": "default",
     "title": "小众软件",
-    "url": "https://meta.appinn.net/latest"
+    "url": "https://meta.appinn.net/"
   },
-  "linksrjoiqn": {
-    "_id": "linksrjoiqn",
-    "order": 8,
+  "linkshcfeoa": {
+    "_id": "linkshcfeoa",
+    "order": 3,
     "parent": "default",
-    "title": "X",
-    "url": "https://x.com/i/flow/login?redirect_after_login=%2Fhome"
+    "title": "哔哩哔哩",
+    "url": "https://www.bilibili.com/",
+    "icon": {
+      "type": "url",
+      "value": "https://www.bilibili.com/favicon.ico"
+    }
+  },
+  "linksmfbddg": {
+    "_id": "linksmfbddg",
+    "order": 5,
+    "parent": "default",
+    "title": "其乐",
+    "url": "https://keylol.com/"
+  },
+  "linkspgaqql": {
+    "_id": "linkspgaqql",
+    "order": 2,
+    "parent": "default",
+    "title": "LINUX DO",
+    "url": "https://linux.do/"
   }
 }
