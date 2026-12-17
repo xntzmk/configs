@@ -1,9 +1,41 @@
 [
-  // Tab close
   { "key": "alt+o", "command": "workbench.action.closeOtherEditors" },
   { "key": "alt+l", "command": "workbench.action.closeEditorsToTheRight" },
 
-  // Diagnostics
-  { "key": "f8", "command": "editor.action.marker.prev" },
-  { "key": "f9", "command": "editor.action.marker.next" }
+  // 侧栏、搜索和 Git 提交框按方向切换区域，文件重命名时保留原快捷键。
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.navigateLeft",
+    "when": "neovim.init && (sideBarFocus && !inputFocus || searchViewletFocus || editorLangId == scminput || findWidgetFocused)"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.navigateDown",
+    "when": "neovim.init && (sideBarFocus && !inputFocus || searchViewletFocus || editorLangId == scminput || findWidgetFocused)"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.navigateUp",
+    "when": "neovim.init && (sideBarFocus && !inputFocus || searchViewletFocus || editorLangId == scminput || findWidgetFocused)"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.navigateRight",
+    "when": "neovim.init && (sideBarFocus && !inputFocus || searchViewletFocus || editorLangId == scminput || findWidgetFocused)"
+  },
+
+  // 普通模式把半屏滚动交给 Neovim，以便移动后居中。
+  {
+    "key": "ctrl+d",
+    "command": "vscode-neovim.send",
+    "args": "<C-d>",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && neovim.ctrlKeysNormal.d && editorLangId not in neovim.editorLangIdExclusions"
+  },
+  {
+    "key": "ctrl+u",
+    "command": "vscode-neovim.send",
+    "args": "<C-u>",
+    "when": "editorTextFocus && neovim.init && neovim.mode == normal && neovim.ctrlKeysNormal.u && editorLangId not in neovim.editorLangIdExclusions"
+  },
+
 ]

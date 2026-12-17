@@ -8,62 +8,59 @@
 
   "window.title": "${rootNameShort}",
   "window.commandCenter": false,
-  "window.menuBarVisibility": "hidden",
 
-  // Workbench
-  "workbench.tree.indent": 15,
-  "workbench.list.smoothScrolling": true,
+  "workbench.colorTheme": "Nikso Plus",
+  "workbench.iconTheme": "vscode-great-icons",
   "workbench.experimental.modernUI": false,
-  "workbench.editor.limit.enabled": true,
-  "workbench.editor.limit.value": 7,
-  "workbench.editor.limit.perEditorGroup": true,
-  "workbench.startupEditor": "welcomePageInEmptyWorkbench",
+  "window.menuBarVisibility": "hidden",
+  "workbench.activityBar.location": "top",
   "workbench.editor.closeOnFileDelete": true,
   "workbench.editor.tabActionCloseVisibility": false,
-  "workbench.colorTheme": "Nikso Plus",
-  "workbench.iconTheme": "material-icon-theme",
+  "workbench.tree.indent": 15,
+  "workbench.list.smoothScrolling": true,
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.editor"
+  },
   "workbench.colorCustomizations": {
-    "[GitHub Plus]": {
+    "[Nikso Plus]": {
       "sideBar.background": "#fdfdfe",
       "editor.background": "#fdfdfe",
-      "editorBracketHighlight.foreground1": "#86cdfc",
-      "editorBracketHighlight.foreground2": "#ebba60",
-      "editorBracketHighlight.foreground3": "#e469b4",
-      "editorBracketHighlight.foreground4": "#92dfd2"
+      "list.activeSelectionBackground": "#2590d880",
+      "editorBracketHighlight.foreground1": "#92dfd2",
+      "editorBracketHighlight.foreground2": "#86cdfc",
+      "editorBracketHighlight.foreground3": "#ebba60",
+      "editorBracketHighlight.foreground4": "#e469b4",
     },
   },
 
-
   // Editor
   "editor.tabSize": 2,
-  "editor.fontSize": 15,
+  "editor.fontSize": 14,
   "editor.fontWeight": "400",
   "editor.lineNumbers": "relative",
-  "editor.fontFamily": "MonoLisaCode, LXGW WenKai Mono",
-  "editor.textMateWebAssembly": true,
+  "editor.fontFamily": " MonoLisa Variable, Maple Mono NL NF CN",
   "editor.fontLigatures": false,
-  "editor.accessibilitySupport": "off",
+  "editor.textMateWebAssembly": true,
+  // "editor.experimentalGpuAcceleration": "on",
+  "editor.occurrencesHighlight": "multiFile",
   "editor.minimap.enabled": false,
   "editor.detectIndentation": false,
   "editor.formatOnSave": true,
+  "editor.renderWhitespace": "none",
+  "editor.gotoLocation.multipleDefinitions": "gotoAndPeek",
   "editor.codeActionsOnSave": {
-    "source.fixAll": "explicit",
+    "source.fixAll": "never",
     "source.fixAll.eslint": "explicit",
     "source.organizeImports": "never",
   },
-  "editor.occurrencesHighlight": "multiFile",
   "editor.find.addExtraSpaceOnTop": false,
+  "editor.bracketPairColorization.enabled": true,
   "editor.codeActionWidget.includeNearbyQuickFixes": true,
-  "editor.stickyScroll.enabled": true,
+  "editor.guides.bracketPairs": "active",
   "editor.smoothScrolling": true,
-  "editor.cursorBlinking": "blink",
   "editor.cursorSmoothCaretAnimation": "on",
-
-  "editor.suggest.preview": true,
-  "editor.suggestSelection": "first",
-  "editor.suggest.insertMode": "insert",
-  "editor.snippetSuggestions": "inline",
-  "editor.suggest.localityBonus": true,
+  "editor.accessibilitySupport": "off",
+  "editor.suggest.insertMode": "replace",
   "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.suggest.snippetsPreventQuickSuggestions": false,
 
@@ -81,7 +78,7 @@
       },
     ],
 
-    "[GitHub Plus]": {
+    "[Nikso Plus]": {
       "textMateRules": [
         {
           "scope": [ "storage.type.function" ],
@@ -92,27 +89,12 @@
           "settings": { "foreground": "#42a5f5" }
         },
         {
-          "scope": [
-            "keyword.control.export",
-            "keyword.control.import",
-            "keyword.control.default",
-            "keyword.control.from",
-            "keyword.control.flow",
-            "storage.modifier",
-            "storage.type.class",
-          ],
+          "scope": [ "keyword.control.export", "keyword.control.import", "keyword.control.default", "keyword.control.from", "keyword.control.flow", "storage.modifier", "storage.type.class", ],
           "settings": { "fontStyle": "italic" }
         },
         {
           "name": "function parameter",
-          "scope": [
-            "entity.name.variable.parameter",
-            "meta.at-rule.function variable",
-            "meta.at-rule.mixin variable",
-            "meta.function.arguments variable.other.php",
-            "meta.selectionset.graphql meta.arguments.graphql variable.arguments.graphql",
-            "variable.parameter",
-          ],
+          "scope": [ "entity.name.variable.parameter", "meta.at-rule.function variable", "meta.at-rule.mixin variable", "meta.function.arguments variable.other.php", "variable.parameter", "meta.selectionset.graphql meta.arguments.graphql variable.arguments.graphql", ],
           "settings": { "fontStyle": "italic", "foreground": "#3a99aa" }
         },
         {
@@ -122,47 +104,16 @@
         },
         {
           "name": "Destructuring / aliasing reference name (LHS)",
-          "scope": [
-            "meta.import variable.other.readwrite",
-            "meta.variable.assignment.destructured.object.coffee variable"
-          ],
+          "scope": [ "meta.import variable.other.readwrite", "meta.variable.assignment.destructured.object.coffee variable" ],
           "settings": { "foreground": "#3a99aa" }
         },
       ]
     }
   },
 
-
-  "vscode-neovim.ctrlKeysForInsertMode": [
-  ],
-  "vscode-neovim.neovimInitVimPaths.win32": "D:/Sync/dotfiles/nvim/init.lua",
-  "vscode-neovim.ctrlKeysForNormalMode": [
-    "h",
-    "j",
-    "k",
-    "l",
-    "i",
-    "o",
-  ],
-  "extensions.experimental.affinity": {
-    "asvetliakov.vscode-neovim": 1
-  },
-
   "search.exclude": {
-    "**/.git": true,
-    "**/.github": true,
-    "**/.nuxt": true,
-    "**/.output": true,
-    "**/.pnpm": true,
-    "**/.vscode": true,
-    "**/.yarn": true,
-    "**/bower_components": true,
-    "**/dist/**": true,
-    "**/logs": true,
-    "**/out/**": true,
     "**/package-lock.json": true,
     "**/pnpm-lock.yaml": true,
-    "**/tmp": true,
     "**/yarn.lock": true
   },
 
@@ -171,34 +122,22 @@
   "terminal.integrated.defaultProfile.windows": "PowerShell",
   "terminal.integrated.fontSize": 14,
   "terminal.integrated.fontWeight": "400",
-  "terminal.integrated.fontFamily": "Maple Mono SC NF",
+  "terminal.integrated.fontFamily": "Maple Mono NL NF CN",
   "terminal.integrated.cursorBlinking": true,
-  "terminal.integrated.tabs.enabled": true,
   "terminal.integrated.enableMultiLinePasteWarning": "never",
   "terminal.integrated.persistentSessionReviveProcess": "never",
 
-  // git
   "git.autofetch": true,
   "git.confirmSync": false,
   "git.enableSmartCommit": true,
 
-
-  // https://github.com/antfu/eslint-config
-  "eslint.quiet": true,
-  "eslint.useFlatConfig": true,
-  "eslint.codeAction.showDocumentation": { "enable": true },
-  "eslint.validate": [ "javascript", "typescript", "javascriptreact", "typescriptreact", "vue", "html", "markdown", "json", "jsonc" ],
-
-
-  // Markdown
   "[markdown]": {
     "editor.wordWrap": "off",
     "editor.formatOnSave": true,
     "editor.quickSuggestions": { "comments": "on", "strings": "on", "other": "on" },
+    "editor.fontFamily": "阅圆",
     "diffEditor.ignoreTrimWhitespace": false,
   },
-  "editor.defaultFormatter": "yzhang.markdown-all-in-one",
-  "markdown-preview-enhanced.codeBlockTheme": "vue.css",
 
   "errorLens.enabledDiagnosticLevels": [ "warning", "error" ],
   "errorLens.excludeBySource": [ "cSpell", "eslint" ],
@@ -207,29 +146,32 @@
   "cSpell.spellCheckOnlyWorkspaceFiles": true,
   "cSpell.userWords": [ "xntzmk" ],
 
+  "vscode-neovim.compositeKeys": {
+    "jj": { "command": "vscode-neovim.escape" },
+    "jk": { "command": "vscode-neovim.escape" },
+  },
+  "vscode-neovim.compositeTimeout": 200,
+  "vscode-neovim.ctrlKeysForNormalMode": [ "o", "i", "u", "d", "h", "j", "k", "l" ],
+  "vscode-neovim.ctrlKeysForInsertMode": [ "y" ],
+  "vscode-neovim.neovimViewportHeightExtend": 3,
+  "vscode-neovim.autoGeneratedDocumentSchemes": [ "git", "output", "debug" ],
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1,
+  },
 
   "explorer.fileNesting.expand": false,
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
     "README*": "AUTHORS, Authors, BACKERS*, Backers*, CHANGELOG*, CITATION*, CODEOWNERS, CODE_OF_CONDUCT*, CONTRIBUTING*, CONTRIBUTORS, COPYING*, CREDITS, Changelog*, Citation*, Code_Of_Conduct*, Codeowners, Contributing*, Contributors, Copying*, Credits, GOVERNANCE.MD, Governance.md, HISTORY.MD, History.md, LICENSE*, License*, MAINTAINERS, Maintainers, README-*, README_*, RELEASE_NOTES*, Readme-*, Readme_*, Release_Notes*, SECURITY.MD, SPONSORS*, Security.md, Sponsors*, authors, backers*, changelog*, citation*, code_of_conduct*, codeowners, contributing*, contributors, copying*, credits, governance.md, history.md, license*, maintainers, readme-*, readme_*, release_notes*, security.md, sponsors*",
     ".env": "*.env, .env.*, .envrc, env.d.ts",
-    ".project": ".classpath",
     ".gitignore": ".gitattributes, .gitmodules, .gitmessage, .mailmap, .git-blame*",
-    "shims.d.ts": "*.d.ts",
     "package.json": ".browserslist*, .circleci*, .commitlint*, .cz-config.js, .czrc, .dlint.json, .dprint.json*, .editorconfig, .eslint*, .firebase*, .flowconfig, .github*, .gitlab*, .gitmojirc.json, .gitpod*, .huskyrc*, .jslint*, .knip.*, .lintstagedrc*, .markdownlint*, .node-version, .nodemon*, .npm*, .nvmrc, .pm2*, .pnp.*, .pnpm*, .prettier*, .pylintrc, .release-please*.json, .releaserc*, .ruff.toml, .sentry*, .simple-git-hooks*, .stackblitz*, .styleci*, .stylelint*, .tazerc*, .textlint*, .tool-versions, .travis*, .versionrc*, .vscode*, .watchman*, .xo-config*, .yamllint*, .yarnrc*, Procfile, apollo.config.*, appveyor*, azure-pipelines*, biome.json*, bower.json, build.config.*, bun.lockb, bunfig.toml, commitlint*, crowdin*, dangerfile*, dlint.json, dprint.json*, electron-builder.*, eslint*, firebase.json, grunt*, gulp*, jenkins*, knip.*, lerna*, lint-staged*, nest-cli.*, netlify*, nodemon*, npm-shrinkwrap.json, nx.*, package-lock.json, package.nls*.json, phpcs.xml, pm2.*, pnpm*, prettier*, pullapprove*, pyrightconfig.json, release-please*.json, release-tasks.sh, release.config.*, renovate*, rollup.config.*, rspack*, ruff.toml, simple-git-hooks*, sonar-project.properties, stylelint*, tslint*, tsup.config.*, turbo*, typedoc*, unlighthouse*, vercel*, vetur.config.*, webpack*, workspace.json, wrangler.toml, xo.config.*, yarn*",
-    "app.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "vue.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "nuxt.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .nuxtignore, .nuxtrc, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "next.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, next-env.d.ts, next-i18next.config.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "vite.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "astro.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "svelte.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, houdini.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, mdsvex.config.js, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vite.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
-    "+page.svelte": "+page.server.ts,+page.server.js,+page.ts,+page.js,+page.gql",
-    "+layout.svelte": "+layout.ts,+layout.ts,+layout.js,+layout.server.ts,+layout.server.js,+layout.gql",
     "*.css": "$(capture).css.map, $(capture).*.css",
     "*.mjs": "$(capture).mjs.map, $(capture).*.mjs, $(capture)_*.mjs",
+    "vite.config.*": "*.env, .babelrc*, .codecov, .cssnanorc*, .env.*, .envrc, .htmlnanorc*, .lighthouserc.*, .mocha*, .postcssrc*, .terserrc*, api-extractor.json, ava.config.*, babel.config.*, capacitor.config.*, contentlayer.config.*, cssnano.config.*, cypress.*, env.d.ts, formkit.config.*, formulate.config.*, histoire.config.*, htmlnanorc.*, i18n.config.*, ionic.config.*, jasmine.*, jest.config.*, jsconfig.*, karma*, lighthouserc.*, panda.config.*, playwright.config.*, postcss.config.*, puppeteer.config.*, rspack.config.*, sst.config.*, svgo.config.*, tailwind.config.*, tsconfig.*, tsdoc.*, uno.config.*, unocss.config.*, vitest.config.*, vuetify.config.*, webpack.config.*, windi.config.*",
   },
-  "[jsonc]": {
+
+  "[json][jsonc]": {
     "editor.defaultFormatter": "vscode.json-language-features"
   }
 }
